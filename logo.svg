@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="600" height="600">
+  <circle cx="150" cy="150" r="141" fill="#1f3529" stroke="#f4ede0" stroke-width="10"/>
+  <g fill="none" stroke="#f4ede0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M110 66 Q100 58 88 60 Q72 63 74 78 Q76 88 92 100 L104 110 Q116 122 108 133 Q100 141 84 139 Q74 138 68 132"/>
+    <path d="M100 72 L108 66"/>
+    <path d="M122 138 L150 62 L176 138 L136 138"/>
+    <path d="M190 64 V138 H226 M190 64 L226 136 M234 60 V140"/>
+    <path d="M66 150 H234"/>
+    <path d="M70 164 V240 H104"/>
+    <path d="M126 240 V166 H160 L133 199 H156 M126 240 H160"/>
+    <ellipse cx="204" cy="202" rx="26" ry="38"/>
+  </g>
+  <text x="150" y="270" text-anchor="middle" fill="#f4ede0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Ristorante Italiano</text>
+</svg>

@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>San Leo — Ristorante Italiano</title>
+<meta name="description" content="San Leo — Italiaans restaurant. Pasta, pizza, vlees en vis. Ook glutenvrije pasta. Bekijk het menu en reserveer.">
+<link rel="canonical" href="https://www.sanleo.nl/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="media/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+<meta name="theme-color" content="#14211a">
+<meta property="og:type" content="restaurant">
+<meta property="og:site_name" content="San Leo">
+<meta property="og:title" content="San Leo — Italiaans restaurant in Hilversum">
+<meta property="og:description" content="Pasta, pizza, vlees en vis aan de Emmastraat. Reserveer online of laat bezorgen.">
+<meta property="og:url" content="https://www.sanleo.nl/">
+<meta property="og:image" content="https://www.sanleo.nl/media/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="nl_NL">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"San Leo",
+  "alternateName":"San Leo Ristorante Italiano",
+  "url":"https://www.sanleo.nl/",
+  "image":"https://www.sanleo.nl/media/og.jpg",
+  "logo":"https://www.sanleo.nl/logo.svg",
+  "telephone":"+31356210206",
+  "email":"info@sanleo.nl",
+  "servesCuisine":["Italiaans","Pizza","Pasta"],
+  "priceRange":"€€",
+  "acceptsReservations":true,
+  "paymentAccepted":"Contant, Tikkie",
+  "areaServed":"Het Gooi",
+  "hasMenu":"https://www.sanleo.nl/#menu",
+  "address":{"@type":"PostalAddress","streetAddress":"Emmastraat 13","postalCode":"1211 NE","addressLocality":"Hilversum","addressCountry":"NL"},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"17:00","closes":"22:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Sunday"],"opens":"17:00","closes":"23:00"}
+  ],
+  "sameAs":["https://www.instagram.com/sanleohilversum/"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14211a; --slate:#2e4a3a; --slate-2:#1f3529;
+    --linen:#f4ede0; --linen-2:#e8dcc6; --brass:#c2a374; --brass-d:#8f6f3f;
+    --muted:#8a8270;
+    --serif:'Cormorant Garamond', Georgia, serif; --sans:'Inter', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{overflow-x:hidden}
+  body{font-family:var(--sans);background:var(--linen);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--brass);font-weight:600}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.05}
+  h2{font-size:clamp(2.2rem,5vw,3.4rem);margin:.4rem 0 1rem}
+  .btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:500;font-size:.92rem;letter-spacing:.02em;transition:.2s}
+  .btn-primary{background:var(--brass);color:var(--ink)}
+  .btn-primary:hover{background:var(--linen)}
+  .btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.08)}
+
+  .logo-svg{display:block;width:100%;height:100%}
+  .nav-logo{width:54px;height:54px;display:block}
+  .hero-logo{width:clamp(120px,16vw,160px);height:clamp(120px,16vw,160px);margin-bottom:24px;filter:drop-shadow(0 10px 30px rgba(0,0,0,.35))}
+  .foot-logo{width:64px;height:64px;display:block}
+
+  /* NAV */
+  nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+  nav.scrolled{background:rgba(20,33,26,.94);backdrop-filter:blur(10px)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .links{display:flex;gap:32px;align-items:center}
+  .links a{color:rgba(255,255,255,.82);font-size:.9rem}
+  .links a:hover{color:#fff}
+  .links .btn{padding:10px 22px;color:var(--ink)}
+  .burger{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+
+  /* HERO */
+  .hero{min-height:100vh;display:flex;align-items:center;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(180deg,rgba(20,33,26,.35),rgba(20,33,26,.9)),
+      radial-gradient(circle at 78% 28%,#3f6650 0,#1f3529 45%,#14211a 100%);}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.06;
+    background-image:radial-gradient(#fff 1px,transparent 1px);background-size:22px 22px}
+  .hero .wrap{position:relative;z-index:1;width:100%}
+  .hero{padding:120px 0 150px}
+  .hero h1{font-size:clamp(3.4rem,10vw,7.5rem);margin:.6rem 0 1rem}
+  .hero h1 em{color:var(--brass);font-style:italic}
+  .hero p{font-size:1.1rem;max-width:440px;color:rgba(255,255,255,.75);margin-bottom:2rem;font-weight:300}
+  .hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-meta{position:absolute;bottom:32px;left:0;right:0;z-index:1}
+  .hero-meta .wrap{display:flex;gap:44px;flex-wrap:wrap;font-size:.85rem;color:rgba(255,255,255,.6)}
+  .hero-meta b{color:#fff;font-weight:500;display:block}
+
+  section{padding:110px 0}
+
+  /* INTRO */
+  .intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .intro p{color:#4a4a46;font-size:1.05rem;max-width:440px}
+  .quote{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--ink);border-left:2px solid var(--brass);padding-left:16px;margin-top:1.2rem}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:2rem}
+  .pillar{border-top:2px solid var(--brass);padding-top:12px}
+  .pillar b{font-family:var(--serif);font-size:1.3rem;display:block}
+  .pillar small{color:var(--muted)}
+  .ph{border-radius:18px;background:linear-gradient(135deg,var(--linen-2),#d8c8aa);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+  .intro .ph{aspect-ratio:4/5}
+
+  /* MENU */
+  .menu{background:var(--slate-2);color:var(--linen)}
+  .menu-head{text-align:center;max-width:560px;margin:0 auto 40px}
+  .menu-head p{color:rgba(241,237,230,.55);font-size:.95rem}
+  .tabs-wrap{position:sticky;top:76px;z-index:10;background:var(--slate-2);padding:12px 0;margin-bottom:36px}
+  .tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;justify-content:center;padding:0 4px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;background:none;border:1px solid rgba(241,237,230,.18);color:var(--linen);padding:9px 20px;border-radius:999px;font:500 .85rem var(--sans);cursor:pointer;transition:.2s;white-space:nowrap}
+  .tab.active,.tab:hover{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+  .panel{display:none;max-width:920px;margin:0 auto}
+  .panel.active{display:block;animation:fade .35s}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+  .panel-title{text-align:center;margin-bottom:24px}
+  .panel-title h3{font-size:2rem;font-weight:500}
+  .panel-title small{color:rgba(241,237,230,.5);font-style:italic}
+  .dishes{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+  .dish{padding:16px 0;border-bottom:1px solid rgba(241,237,230,.09)}
+  .dish-top{display:flex;align-items:baseline;gap:10px}
+  .dish h4{font-family:var(--serif);font-size:1.4rem;font-weight:500;line-height:1.2}
+  .dots{flex:1;border-bottom:1px dotted rgba(241,237,230,.22);transform:translateY(-5px);min-width:16px}
+  .price{font-family:var(--serif);font-size:1.3rem;color:var(--brass);white-space:nowrap}
+  .dish p{font-size:.86rem;color:rgba(241,237,230,.55);margin-top:2px}
+  .tag{font:600 .6rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#cfe0b0;border:1px solid rgba(207,224,176,.4);padding:2px 7px;border-radius:99px;margin-left:8px;vertical-align:middle}
+  .menu-note{text-align:center;margin-top:40px;color:rgba(241,237,230,.5);font-size:.85rem}
+
+  /* BESTELLEN */
+  .order{background:var(--slate);color:var(--linen)}
+  .order-head{text-align:center;max-width:560px;margin:0 auto 44px}
+  .order-head p{color:rgba(244,237,224,.65)}
+  .order-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;max-width:900px;margin:0 auto}
+  .order-card{position:relative;border-radius:24px;padding:36px;border:1px solid rgba(244,237,224,.18);display:flex;flex-direction:column;gap:12px;transition:.25s}
+  .order-card:hover{transform:translateY(-4px);border-color:var(--brass)}
+  .order-card h3{font-size:2rem;font-weight:500}
+  .order-card p{color:rgba(244,237,224,.7);margin-bottom:12px}
+  .order-card .btn{align-self:flex-start}
+  .order-main{background:var(--linen);color:var(--ink);border-color:var(--linen)}
+  .order-main p{color:#4a4a46}
+  .order-main b{color:var(--brass-d)}
+  .badge{align-self:flex-start;font:600 .7rem var(--sans);letter-spacing:.14em;text-transform:uppercase;background:var(--brass);color:var(--ink);padding:6px 12px;border-radius:99px}
+  .badge-ghost{background:none;border:1px solid rgba(244,237,224,.35);color:var(--linen)}
+  .btn-outline{border:1px solid rgba(244,237,224,.5);color:var(--linen)}
+  .order-card:hover .btn-outline{background:var(--linen);color:var(--ink)}
+  .hero-deal{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:.9rem;color:rgba(255,255,255,.85)}
+  .hero-deal b{background:var(--brass);color:var(--ink);padding:3px 10px;border-radius:99px;font-size:.75rem;letter-spacing:.06em}
+  .hero-deal:hover{color:#fff}
+  /* RESERVEREN */
+  .reserve .res-grid{text-align:left}
+  .res-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+  .res-intro p{opacity:.8}
+  .res-info{list-style:none;margin:28px 0;border-top:1px solid rgba(244,237,224,.15)}
+  .res-info li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(244,237,224,.15);font-size:.92rem}
+  .res-info span{opacity:.65}
+  .res-info b{font-weight:500}
+  .res-call{font-size:.9rem}
+  .res-call a{color:var(--brass);font-weight:600;font-size:1.1rem}
+  .res-form{background:var(--linen);color:var(--ink);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px;box-shadow:0 30px 60px -25px rgba(0,0,0,.5)}
+  .res-form label{display:flex;flex-direction:column;gap:6px;font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-d)}
+  .res-form label small{text-transform:none;letter-spacing:0;font-weight:400;color:var(--muted)}
+  .res-form input,.res-form select,.res-form textarea{font:400 1rem var(--sans);color:var(--ink);background:#fff;border:1px solid var(--linen-2);border-radius:12px;padding:12px 14px;width:100%;text-transform:none;letter-spacing:0;transition:.15s;-webkit-appearance:none;appearance:none}
+  .res-form select{background-image:linear-gradient(45deg,transparent 50%,var(--brass-d) 50%),linear-gradient(135deg,var(--brass-d) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+  .res-form input:focus,.res-form select:focus,.res-form textarea:focus{outline:none;border-color:var(--brass);box-shadow:0 0 0 3px rgba(194,163,116,.25)}
+  .res-form .invalid{border-color:#c0533a}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .pers{display:flex;gap:6px;flex-wrap:wrap}
+  .pers button{width:44px;height:44px;border-radius:12px;border:1px solid var(--linen-2);background:#fff;font:500 .95rem var(--sans);color:var(--ink);cursor:pointer;transition:.15s}
+  .pers button.on{background:var(--slate-2);border-color:var(--slate-2);color:var(--linen)}
+  .pers button:hover{border-color:var(--brass)}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .res-btn{border:0;cursor:pointer;font-family:var(--sans);margin-top:4px;padding:16px}
+  .res-btn[disabled]{opacity:.6;cursor:wait}
+  .res-msg{font-size:.92rem;min-height:1.2em;text-transform:none}
+  .res-msg.ok{background:#e3ecd8;color:#2e4a3a;padding:14px 16px;border-radius:12px}
+  .res-msg.err{color:#b23b22}
+  /* SFEER */
+  .sfeer{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .sfeer-text p{color:#4a4a46;font-size:1.05rem;max-width:440px}
+  .zaak-fotos{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:260px 190px;gap:12px}
+  .zf{margin:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:var(--linen-2)}
+  .zf img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+  .zf:hover img{transform:scale(1.04)}
+  .zf-groot{grid-column:span 2}
+  @media (max-width:860px){.zaak-fotos{grid-template-rows:220px 150px;gap:10px}}
+
+  /* INFO */
+  .info{background:var(--linen-2)}
+  .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .card{background:var(--linen);border-radius:20px;padding:32px}
+  .card h3{font-size:1.6rem;margin-bottom:16px}
+  .hours li{display:grid;grid-template-columns:1.1fr 1fr .8fr;gap:6px;list-style:none;padding:7px 0;border-bottom:1px solid var(--linen-2);font-size:.88rem}
+  .hours li span:not(:first-child){color:var(--muted);text-align:right}
+  .hours li.head span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-d)}
+  .hours li.today,.hours li.today span{font-weight:600;color:var(--brass-d)}
+  .map{padding:0;overflow:hidden;min-height:300px}
+  .map iframe{width:100%;height:100%;min-height:300px;border:0;display:block;filter:grayscale(.6)}
+  .contact a,.contact p{display:block;padding:6px 0;font-size:.95rem}
+  .contact a:hover{color:var(--brass-d)}
+  .socials{display:flex;gap:10px;margin-top:16px}
+  .socials a{width:42px;height:42px;border-radius:50%;background:var(--slate);color:var(--linen);display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:600}
+  .socials a:hover{background:var(--brass)}
+
+  /* RESERVE */
+  .reserve{background:var(--slate);color:#fff;text-align:center}
+  .reserve p{opacity:.75;margin-bottom:2rem}
+
+  footer{background:var(--ink);color:rgba(241,237,230,.45);padding:40px 0;font-size:.82rem}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  footer .logo{font-size:.85rem;color:rgba(241,237,230,.7)}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:.8s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:860px){
+    .res-grid{grid-template-columns:1fr;gap:36px}
+    .res-form{padding:24px}
+    .row2{grid-template-columns:1fr}
+    .links{position:fixed;inset:76px 0 auto 0;background:var(--ink);flex-direction:column;padding:24px;gap:20px;display:none}
+    .links.open{display:flex}
+    .burger{display:block}
+    .intro,.info-grid,.dishes{grid-template-columns:1fr}
+    .tabs{justify-content:flex-start}
+    .sfeer{grid-template-columns:1fr;gap:40px}
+    .order-grid{grid-template-columns:1fr}
+    .order-card{padding:28px}
+    section{padding:80px 0}
+    .hero-meta{display:none}
+  }
+  /* Hero gecentreerd */
+  .hero .wrap{text-align:center}
+  .hero-logo{margin-left:auto;margin-right:auto}
+  .hero p{margin-left:auto;margin-right:auto}
+  .hero .cta{justify-content:center}
+  .hero-meta .wrap{justify-content:center;text-align:center}
+
+  /* ===== EXTRA'S ===== */
+  .nav-right{display:flex;align-items:center;gap:14px}
+  @media (min-width:861px){.links{margin-left:auto;margin-right:20px}}
+  .lang{background:none;border:1px solid rgba(244,237,224,.35);color:var(--linen);font:600 .72rem var(--sans);letter-spacing:.12em;padding:0 14px;min-height:40px;border-radius:99px;cursor:pointer}
+  .burger{min-width:44px;min-height:44px}
+  .lang:hover{border-color:var(--brass);color:var(--brass)}
+  .open-pill{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:rgba(255,255,255,.88);background:rgba(244,237,224,.08);border:1px solid rgba(244,237,224,.16);padding:6px 14px;border-radius:99px;margin-bottom:18px}
+  .open-pill .dot{width:8px;height:8px;border-radius:50%;background:#e07a5f;box-shadow:0 0 0 4px rgba(224,122,95,.18)}
+  .open-pill.is-open .dot{background:#7fc97f;box-shadow:0 0 0 4px rgba(127,201,127,.2);animation:pulse 2s infinite}
+  @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(127,201,127,.05)}}
+  .hero-rating{display:block;margin-top:14px;font-size:.85rem;color:rgba(255,255,255,.7)}
+  .hero-rating b{color:var(--brass);letter-spacing:.1em}
+  .hero-rating:hover{color:#fff}
+
+  .hero-lang{display:inline-block;margin-top:18px;background:rgba(244,237,224,.08);border:1px solid rgba(244,237,224,.2);color:rgba(255,255,255,.85);font:500 .82rem var(--sans);padding:8px 16px;border-radius:99px;cursor:pointer;transition:.2s}
+  .hero-lang:hover{border-color:var(--brass);color:#fff}
+  .hero-lang u{text-underline-offset:3px;text-decoration-color:var(--brass)}
+  .hero .hero-rating+.hero-lang{display:table;margin-left:auto;margin-right:auto}
+  #pizze .panel-title small{display:inline-block;margin-top:10px;font-style:normal;font-size:.85rem;color:var(--ink);background:var(--brass);padding:6px 14px;border-radius:99px;line-height:1.4}
+  .menu-tools{gap:10px;flex-wrap:wrap}
+  .halal-toggle{border-color:rgba(194,163,116,.6);color:var(--brass)}
+  .veg-toggle.halal-toggle.on{background:var(--brass);color:var(--ink);border-style:solid}
+  .tag-halal{color:var(--brass);border-color:rgba(194,163,116,.5)}
+  .halal-note{font-size:.78rem!important;color:var(--brass)!important;font-style:italic;margin-top:3px!important}
+  /* bevestiging na reserveren */
+  .res-done{background:var(--linen);color:var(--ink);border-radius:24px;padding:36px 32px 30px;box-shadow:0 30px 60px -25px rgba(0,0,0,.5);animation:fadein .4s ease}
+  @keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .res-done .eyebrow{color:var(--brass-d)}
+  .res-done h3{font-family:var(--serif);font-size:clamp(1.8rem,5vw,2.2rem);font-weight:600;margin:6px 0 8px;color:var(--ink);line-height:1.15}
+  .res-done>p{color:#5a5a55;margin-bottom:22px}
+  .done-list{list-style:none;border-top:1px solid var(--linen-2);margin-bottom:20px}
+  .done-list li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--linen-2);font-size:.95rem}
+  .done-list span{color:var(--muted)}
+  .done-list b{font-weight:600;text-align:right}
+  .done-mail{font-size:.88rem;color:var(--muted);margin-bottom:22px}
+  .done-mail b{color:var(--ink);font-weight:600}
+  .done-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .btn-line{border:1px solid var(--linen-2);background:#fff;color:var(--ink)}
+  .btn-line:hover{border-color:var(--brass)}
+  .done-again{display:inline-block;margin-top:18px;background:none;border:0;color:var(--brass-d);font:500 .88rem var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:0}
+  /* uit onze keuken */
+  .keuken{background:var(--linen);padding:90px 0}
+  .keuken-head{margin-bottom:28px}
+  .keuken-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:12px;grid-auto-flow:dense}
+  .kfoto{position:relative;margin:0;overflow:hidden;border-radius:14px;background:var(--linen-2);cursor:zoom-in}
+  .kfoto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .kfoto:hover img{transform:scale(1.04)}
+  .kfoto figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;background:linear-gradient(transparent,rgba(20,33,26,.78));color:var(--linen);font-family:var(--serif);font-size:1.08rem;line-height:1.2}
+  .k-hero{grid-column:span 2;grid-row:span 2}
+  .k-tall{grid-row:span 2}
+  .k-wide{grid-column:span 2}
+  /* foto's in menu */
+  .dish.has-foto{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center}
+  .dish-thumb{width:64px;height:64px;border-radius:12px;overflow:hidden;border:0;padding:0;background:none;cursor:zoom-in;flex:none}
+  .dish-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+  .dish-thumb:hover img{transform:scale(1.08)}
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:200;background:rgba(12,18,15,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .25s}
+  .lb.open{opacity:1;pointer-events:auto}
+  .lb img{max-width:min(1100px,100%);max-height:80vh;border-radius:12px;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  .lb p{color:var(--linen);font-family:var(--serif);font-size:1.4rem;margin-top:16px}
+  .lb-close{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(244,237,224,.3);background:none;color:var(--linen);font-size:1.4rem;cursor:pointer}
+  @media (max-width:860px){
+    .keuken{padding:64px 0}
+    .keuken-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:10px}
+    .k-hero,.k-wide{grid-column:span 2}
+    .k-hero{grid-row:span 2}
+    .kfoto figcaption{font-size:.95rem}
+    }
+  .res-privacy{font-size:.75rem;color:var(--muted);margin-top:-6px}
+  /* bestelinfo */
+  .order-facts{list-style:none;margin:4px 0 14px;border-top:1px solid var(--linen-2)}
+  .order-facts li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--linen-2);font-size:.88rem}
+  .order-facts span{color:var(--muted)}
+  .order-facts b{font-weight:600;text-align:right;color:var(--ink)}
+  /* groepen */
+  .groepen{background:var(--slate-2);color:var(--linen);padding:80px 0}
+  .groep-in{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+  .groepen p{color:rgba(244,237,224,.75);max-width:520px}
+  .groep-cta{display:flex;flex-direction:column;align-items:flex-start;gap:12px;border-left:1px solid rgba(244,237,224,.15);padding-left:40px}
+  .groep-num{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+  .groep-num b{font-family:var(--serif);font-size:4rem;line-height:1;color:var(--brass);font-weight:500}
+  .groep-num span{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,237,224,.6)}
+  @media (max-width:860px){
+    .groepen{padding:64px 0}
+    .groep-in{grid-template-columns:1fr;gap:28px}
+    .groep-cta{border-left:0;padding-left:0;border-top:1px solid rgba(244,237,224,.15);padding-top:24px}
+  }
+  .contact .park{margin-top:6px;padding-top:12px;border-top:1px solid var(--linen-2);font-size:.92rem}
+  .contact .park b{font-weight:600}
+  .pers-extra{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+  .pers-extra[hidden]{display:none}
+  .pers-extra span{font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brass-d)}
+  .pers-extra input{max-width:140px}
+  .res-cap{font-size:.88rem;text-transform:none;margin-top:-4px}
+  .res-cap:empty{display:none}
+  .res-cap.vol{background:#f6dfd8;color:#b23b22;padding:10px 12px;border-radius:10px}
+  .res-cap.bijna{background:#f3ead8;color:var(--brass-d);padding:10px 12px;border-radius:10px}
+  .hero{background:#14211a}
+  .hero::before{content:"";position:absolute;inset:-20px;background:url('media/hero-interieur.webp') center 40%/cover no-repeat;filter:blur(2px);transform:scale(1.03);z-index:0}
+  .hero::after{content:"";position:absolute;inset:0;opacity:1;background:linear-gradient(180deg,rgba(20,33,26,.78) 0%,rgba(20,33,26,.66) 45%,rgba(20,33,26,.9) 100%);z-index:0}
+  .hero .wrap,.hero-meta{z-index:1}
+  .aziz{margin:0;display:flex;flex-direction:column;align-items:center;cursor:zoom-in}
+  .aziz img{width:min(100%,480px);aspect-ratio:43/40;border-radius:22px;object-fit:cover;display:block;border:6px solid #fff;box-shadow:0 30px 60px -25px rgba(20,33,26,.5);transition:transform .5s}
+  .aziz:hover img{transform:scale(1.02)}
+  .aziz figcaption{margin-top:20px;text-align:center;display:flex;flex-direction:column}
+  .aziz figcaption b{font-family:var(--serif);font-size:1.8rem;font-weight:600;line-height:1;color:var(--ink)}
+  .aziz figcaption span{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-d);margin-top:6px}
+  @media (max-width:860px){.aziz img{width:100%}}
+  /* filter */
+  .menu-tools{display:flex;justify-content:center;margin:-16px 0 8px}
+  .veg-toggle{background:none;border:1px dashed rgba(207,224,176,.5);color:#cfe0b0;font:500 .82rem var(--sans);padding:8px 16px;border-radius:99px;cursor:pointer;transition:.2s}
+  .veg-toggle.on{background:#cfe0b0;color:var(--ink);border-style:solid}
+  .dish.hide,.tab.hide{display:none}
+
+  /* dranken */
+  .drinks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px 40px}
+  .dgroup h4{font-family:var(--serif);font-size:1.5rem;font-weight:500;border-bottom:1px solid rgba(241,237,230,.15);padding-bottom:6px;margin-bottom:6px;display:flex;justify-content:space-between;align-items:baseline}
+  .dgroup h4 small{font:500 .62rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:rgba(241,237,230,.45)}
+  .drow{display:flex;gap:10px;padding:5px 0;font-size:.9rem;align-items:baseline}
+  .drow span:first-child{flex:1}
+  .drow em{display:block;font-size:.76rem;color:rgba(241,237,230,.5)}
+  .drow .dp{color:var(--brass);font-family:var(--serif);font-size:1.08rem;white-space:nowrap}
+
+  /* reviews */
+  .reviews{background:var(--linen-2)}
+  .rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+  .score{display:flex;align-items:center;gap:16px;background:var(--linen);border-radius:20px;padding:16px 22px}
+  .score-num{font-family:var(--serif);font-size:3rem;line-height:1;color:var(--slate)}
+  .score small{display:block;color:var(--muted);font-size:.8rem}
+  .score b{font-size:.95rem;display:block}
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .rev{background:var(--linen);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:16px;position:relative}
+  .rev::before{content:"\201C";position:absolute;top:6px;right:22px;font-family:var(--serif);font-size:6rem;line-height:1;color:var(--brass);opacity:.35}
+  .stars{color:var(--brass);letter-spacing:3px;font-size:1rem}
+  .rev blockquote{font-family:var(--serif);font-size:1.4rem;line-height:1.3;color:var(--ink);flex:1}
+  .rev footer{background:none;padding:0;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;gap:8px}
+  .rev footer b{color:var(--ink);font-weight:600}
+  .rev-more{display:inline-block;margin-top:28px;color:var(--brass-d);font-weight:600;font-size:.9rem}
+  .rev-more:hover{text-decoration:underline}
+
+  /* mobiele knoppenbalk */
+  .mbar{display:none}
+  @media (max-width:860px){
+    .mbar{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,33,26,.96);backdrop-filter:blur(10px);border-top:1px solid rgba(244,237,224,.1);transform:translateY(110%);transition:transform .3s}
+    .mbar.show{transform:none}
+    .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 6px;border-radius:14px;font-size:.85rem;font-weight:600;color:var(--linen);border:1px solid rgba(244,237,224,.2)}
+    .mbar a.main{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+    body{padding-bottom:76px}
+    .drinks,.rev-grid{grid-template-columns:1fr}
+    .rev blockquote{font-size:1.25rem}
+  }
+  @media (min-width:861px) and (max-width:1050px){.drinks{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sanleo-logo" viewBox="0 0 300 300">
+    <circle cx="150" cy="150" r="141" style="fill:var(--logo-bg,#1f3529);stroke:var(--logo-fg,#f4ede0)" stroke-width="10"/>
+    <g fill="none" style="stroke:var(--logo-fg,#f4ede0)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M110 66 Q100 58 88 60 Q72 63 74 78 Q76 88 92 100 L104 110 Q116 122 108 133 Q100 141 84 139 Q74 138 68 132"/>
+      <path d="M100 72 L108 66"/>
+      <path d="M122 138 L150 62 L176 138 L136 138"/>
+      <path d="M190 64 V138 H226 M190 64 L226 136 M234 60 V140"/>
+      <path d="M66 150 H234"/>
+      <path d="M70 164 V240 H104"/>
+      <path d="M126 240 V166 H160 L133 199 H156 M126 240 H160"/>
+      <ellipse cx="204" cy="202" rx="26" ry="38"/>
+    </g>
+    <text x="150" y="270" text-anchor="middle" style="fill:var(--logo-fg,#f4ede0)" font-family="Inter, Helvetica, Arial, sans-serif" font-size="15" font-weight="500">Ristorante Italiano</text>
+  </symbol>
+</svg>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a href="#" class="logo-link nav-logo"><svg class="logo-svg" role="img" aria-label="San Leo Ristorante Italiano"><use href="#sanleo-logo"/></svg></a>
+    <div class="links" id="links">
+      <a href="#menu">Menu</a>
+      <a href="#bestellen" data-en="Delivery">Bezorgen</a>
+      <a href="#sfeer" data-en="Atmosphere">Sfeer</a>
+      <a href="#over" data-en="About">Over ons</a>
+      <a href="#info">Contact</a>
+      <a href="#reserveren" class="btn btn-primary" data-en="Book a table">Reserveer</a>
+    </div>
+    <div class="nav-right">
+      <button class="lang" id="langBtn" aria-label="Switch to English">🇬🇧 EN</button>
+      <button class="burger" id="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-logo"><svg class="logo-svg" role="img" aria-label="San Leo Ristorante Italiano"><use href="#sanleo-logo"/></svg></div>
+    <div class="open-pill" id="openPill"><span class="dot"></span><span id="openTxt">&nbsp;</span></div>
+    <div class="eyebrow">Ristorante · Cucina Italiana</div>
+    <h1 data-en="Simply <em>good</em><br>Italian.">Gewoon <em>goed</em><br>Italiaans.</h1>
+    <p data-en="Italian restaurant in Hilversum. Dine in or get it delivered.">Italiaans restaurant in Hilversum. Schuif aan of laat bezorgen.</p>
+    <div class="cta">
+      <a href="#reserveren" class="btn btn-primary" data-en="Book a table">Reserveer een tafel</a>
+      <a href="#bestellen" class="btn btn-ghost" data-en="🛵 Order delivery">🛵 Laat bezorgen</a>
+      <a href="#menu" class="btn btn-ghost" data-en="View menu">Bekijk menu</a>
+    </div>
+    <a href="#bestellen" class="hero-deal" data-en="<b>10% OFF</b> Order by phone for delivery or takeaway →"><b>10% KORTING</b> Bel en bestel voor bezorgen of afhalen →</a>
+    <a href="#reviews" class="hero-rating" data-en="<b>★★★★★</b> 9.0 on TheFork · 150 reviews"><b>★★★★★</b> 9,0 op TheFork · 150 reviews</a>
+    <button type="button" class="hero-lang" id="heroLang" data-en="🇳🇱 Liever Nederlands? <u>Klik hier</u>">🇬🇧 Also available in English · <u>Switch to English</u></button>
+  </div>
+  <div class="hero-meta">
+    <div class="wrap">
+      <div><b data-en="Today">Vandaag</b><span id="todayHours">17:00 – 22:00</span></div>
+      <div><b data-en="Address">Adres</b>Emmastraat 13, Hilversum</div>
+      <div><b data-en="Call us">Bel ons</b>035 621 02 06</div>
+    </div>
+  </div>
+</header>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="menu-head reveal">
+      <div class="eyebrow">La Carta</div>
+      <h2 data-en="Our menu">Ons menu</h2>
+      <p data-en="Prices in euros.">Prijzen in euro's.</p>
+    </div>
+    <div class="menu-tools"><button class="veg-toggle" id="vegToggle" data-en="🌱 Vegetarian only">🌱 Alleen vegetarisch</button><button class="veg-toggle halal-toggle" id="halalToggle" data-en="Halal options">Halal-opties</button></div>
+    <div class="tabs-wrap"><div class="tabs" id="tabs"></div></div>
+    <div id="panels"></div>
+    <p class="menu-note" data-en="Gluten-free pasta available · Halal? Let us know when ordering and we'll leave out anything that isn't halal · Allergies? Just tell us.">Glutenvrije pasta mogelijk · Halal? Geef het aan bij je bestelling, dan laten we alles weg wat niet halal is · Allergieën? Laat het ons weten.</p>
+  </div>
+</section>
+
+<section class="order" id="bestellen">
+  <div class="wrap">
+    <div class="order-head reveal">
+      <div class="eyebrow">Ordina o prenota</div>
+      <h2 data-en="Delivery or a table?">Bezorgen of aanschuiven?</h2>
+      <p data-en="Enjoy San Leo at home, or come and eat with us.">Geniet van San Leo bij jou thuis, of kom gezellig bij ons eten.</p>
+    </div>
+    <div class="order-grid">
+      <a href="tel:+31356210206" class="order-card order-main reveal">
+        <span class="badge" data-en="🛵 Delivery &amp; takeaway · 10% off">🛵 Bezorgen &amp; afhalen · 10% korting</span>
+        <h3 data-en="Delivery or takeaway">Bezorgen of afhalen</h3>
+        <p data-en="Call and order directly with us and get <b>10% off</b>, for delivery and takeaway.">Bel en bestel direct bij ons en krijg <b>10% korting</b>, bij bezorgen én afhalen.</p>
+        <ul class="order-facts">
+          <li><span data-en="Delivery area">Bezorggebied</span><b data-en="Hilversum and surroundings">Hilversum en omgeving</b></li>
+          <li><span data-en="Minimum order">Minimaal bedrag</span><b>€ 20</b></li>
+          <li><span data-en="Delivery hours">Bezorgtijden</span><b data-en="Tue – Sun, 17:00 – 21:00">di t/m zo, 17:00 – 21:00</b></li>
+          <li><span data-en="Payment">Betalen</span><b data-en="Cash or Tikkie">Contant of Tikkie</b></li>
+        </ul>
+        <span class="btn btn-primary">📞 035 621 02 06</span>
+      </a>
+      <a href="#reserveren" class="order-card reveal">
+        <span class="badge badge-ghost" data-en="🍽️ Dine in">🍽️ Aanschuiven</span>
+        <h3 data-en="Book a table">Reserveer een tafel</h3>
+        <p data-en="Book online in under a minute. Tuesday to Sunday from 17:00.">Online reserveren in minder dan een minuut. Dinsdag t/m zondag vanaf 17:00.</p>
+        <span class="btn btn-outline" data-en="Book now →">Direct reserveren →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="sfeer">
+  <div class="wrap sfeer">
+    <div class="sfeer-text reveal">
+      <div class="eyebrow">Atmosfera</div>
+      <h2 data-en="Come on in.">Kom binnen.</h2>
+      <p data-en="A warm interior, a set table and a good glass of wine. Great for groups and parties too.">Een warm interieur, een gedekte tafel en een goed glas wijn. Ook leuk voor groepen en feestjes.</p>
+      <a href="#reserveren" class="btn btn-primary" style="margin-top:1.5rem" data-en="Book a table">Reserveer een tafel</a>
+    </div>
+    <div class="zaak-fotos reveal">
+      <figure class="zf zf-groot" data-groot="media/zaak-interieur.webp"><img src="media/zaak-interieur.webp" alt="Interieur van restaurant San Leo" loading="lazy"></figure>
+      <figure class="zf" data-groot="media/zaak-bar.webp"><img src="media/zaak-bar.webp" alt="De bar en het wijnrek" loading="lazy"></figure>
+      <figure class="zf" data-groot="media/zaak-raam.webp"><img src="media/zaak-raam.webp" alt="Tafels bij het raam" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="keuken" id="keuken">
+  <div class="wrap">
+    <div class="keuken-head reveal">
+      <div class="eyebrow">Dalla cucina</div>
+      <h2 data-en="From our kitchen">Uit onze keuken</h2>
+    </div>
+    <div class="keuken-grid">
+      <figure class="kfoto k-hero reveal" data-groot="media/foto-tafel.webp"><img src="media/foto-tafel.webp" alt="Gerechten van San Leo op tafel" loading="lazy"><figcaption>Little Italy</figcaption></figure>
+      <figure class="kfoto k-tall reveal" data-groot="media/foto-filetto.webp"><img src="media/foto-filetto.webp" alt="Filetto di manzo" loading="lazy"><figcaption>Filetto di manzo</figcaption></figure>
+      <figure class="kfoto reveal" data-groot="media/foto-gamberoni.webp"><img src="media/foto-gamberoni.webp" alt="Tagliatelle con gamberoni" loading="lazy"><figcaption>Tagliatelle con gamberoni</figcaption></figure>
+      <figure class="kfoto reveal" data-groot="media/foto-burrata.webp"><img src="media/foto-burrata.webp" alt="Burrata caprese" loading="lazy"><figcaption>Burrata caprese</figcaption></figure>
+      <figure class="kfoto k-wide reveal" data-groot="media/gerecht-vongole.webp"><img src="media/gerecht-vongole.webp" alt="Spaghetti alle vongole" loading="lazy"><figcaption>Spaghetti alle vongole</figcaption></figure>
+      <figure class="kfoto reveal" data-groot="media/foto-pizza-sanleo.webp"><img src="media/foto-pizza-sanleo.webp" alt="Pizza San Leo" loading="lazy"><figcaption>Pizza San Leo</figcaption></figure>
+      <figure class="kfoto reveal" data-groot="media/foto-carbonara.webp"><img src="media/foto-carbonara.webp" alt="Spaghetti alla carbonara" loading="lazy"><figcaption>Spaghetti alla carbonara</figcaption></figure>
+      <figure class="kfoto reveal" data-groot="media/foto-pizza-verdure.webp"><img src="media/foto-pizza-verdure.webp" alt="Pizza verdure" loading="lazy"><figcaption>Pizza verdure</figcaption></figure>
+      <figure class="kfoto reveal" data-groot="media/foto-pizza-pollo.webp"><img src="media/foto-pizza-pollo.webp" alt="Pizza pollo" loading="lazy"><figcaption>Pizza pollo</figcaption></figure>
+      <figure class="kfoto k-wide reveal" data-groot="media/foto-bolognese.webp"><img src="media/foto-bolognese.webp" alt="Spaghetti alla bolognese" loading="lazy"><figcaption>Spaghetti alla bolognese</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="groepen" id="groepen">
+  <div class="wrap groep-in reveal">
+    <div>
+      <div class="eyebrow" data-en="Groups &amp; parties">Groepen &amp; feesten</div>
+      <h2 data-en="Celebrating something?">Iets te vieren?</h2>
+      <p data-en="Birthday, company dinner or family party: groups are very welcome. You can also hire the whole restaurant, for up to about 55 guests.">Verjaardag, bedrijfsdiner of familiefeest: groepen zijn van harte welkom. Je kunt ook de hele zaak afhuren, voor ongeveer 55 personen.</p>
+    </div>
+    <div class="groep-cta">
+      <div class="groep-num"><b>55</b><span data-en="guests max.">personen max.</span></div>
+      <a href="tel:+31356210206" class="btn btn-primary">035 621 02 06</a>
+      <a href="mailto:info@sanleo.nl?subject=Groep%20of%20feest%20bij%20San%20Leo" class="btn btn-ghost" data-en="Email us">Mail ons</a>
+    </div>
+  </div>
+</section>
+
+<section id="over">
+  <div class="wrap intro">
+    <div class="reveal">
+      <div class="eyebrow" data-en="Our story">Ons verhaal</div>
+      <h2 data-en="8 years<br>of love.">Al 8 jaar<br>met liefde.</h2>
+      <p data-en="In 2018, Aziz opened the doors of San Leo on the Emmastraat. What started as a dream has grown into a true family business. Every day we're there with love, care and plenty of joy: in the kitchen, at the table and with our guests. No chain and no fuss, just honest Italian food. We want you to feel at home with us, and above all to leave with a full stomach and a smile.">In 2018 opende Aziz de deuren van San Leo aan de Emmastraat. Wat begon als een droom, is uitgegroeid tot een echt familiebedrijf. Elke dag staan we er met liefde, aandacht en veel plezier: in de keuken, aan tafel en bij onze gasten. Geen keten en geen poespas, gewoon eerlijk Italiaans eten. Wij vinden het belangrijk dat je je bij ons thuis voelt en vooral dat je met een volle buik en een glimlach naar huis gaat.</p>
+      <p class="quote"><span data-en="&quot;Eat at San Leo and you're at home with us.&quot;">"Wie bij San Leo eet, is bij ons thuis."</span><br><small style="font-family:var(--sans);font-style:normal;font-size:.8rem;color:var(--muted)" >— Aziz</small></p>
+      <div class="pillars">
+        <div class="pillar"><b data-en="Fresh">Vers</b><small data-en="Made fresh every day">Elke dag vers bereid</small></div>
+        <div class="pillar"><b data-en="Gluten-free">Glutenvrij</b><small data-en="Gluten-free pasta too">Ook glutenvrije pasta</small></div>
+        <div class="pillar"><b data-en="Delivery">Bezorgen</b><small data-en="Right to your door">Ook bij jou thuis</small></div>
+      </div>
+    </div>
+    <figure class="aziz reveal" data-groot="media/handgemaakt.webp" data-naam="Met de hand gemaakt"><img src="media/handgemaakt-portret.webp" alt="Pizza wordt met de hand belegd" loading="lazy"><figcaption><b data-en="Made by hand">Met de hand gemaakt</b><span data-en="Fresh every day">Elke dag vers</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="rev-head reveal">
+      <div>
+        <div class="eyebrow">Recensioni</div>
+        <h2 data-en="What our guests say">Wat gasten zeggen</h2>
+      </div>
+      <div class="score">
+        <span class="score-num">9,0</span>
+        <div><span class="stars">★★★★★</span><b data-en="Excellent on TheFork">Uitstekend op TheFork</b><small data-en="based on 150 reviews">op basis van 150 reviews</small></div>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>De vissoep, pasta en tongfilet waren voortreffelijk. Super aardige bediening, het was echt een feestje!</blockquote>
+        <footer><b>Joke</b><span>Eet.nu · 9,7</span></footer>
+      </article>
+      <article class="rev reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>Heerlijke pasta, lasagna en ossenhaas gegeten! Alles was perfect op smaak.</blockquote>
+        <footer><b>Freek</b><span>TheFork · 10/10</span></footer>
+      </article>
+      <article class="rev reveal">
+        <span class="stars">★★★★★</span>
+        <blockquote>Een geweldig restaurant met fantastisch eten.</blockquote>
+        <footer><b>John</b><span>TheFork · 10/10</span></footer>
+      </article>
+    </div>
+    <a class="rev-more" href="https://www.thefork.nl/restaurant/san-leo-r443585" target="_blank" rel="noopener" data-en="Read all reviews on TheFork →">Lees alle reviews op TheFork →</a>
+  </div>
+</section>
+
+<section class="info" id="info">
+  <div class="wrap">
+    <div class="reveal" style="margin-bottom:36px">
+      <div class="eyebrow">Info</div>
+      <h2 data-en="Visit us">Kom langs</h2>
+    </div>
+    <div class="info-grid">
+      <div class="card reveal">
+        <h3 data-en="Opening hours">Openingstijden</h3>
+        <ul class="hours" id="hours">
+          <li class="head"><span></span><span>Restaurant</span><span data-en="Delivery">Bezorgen</span></li>
+          <li data-d="1"><span data-en="Monday">Maandag</span><span data-en="Closed">Gesloten</span><span>–</span></li>
+          <li data-d="2"><span data-en="Tuesday">Dinsdag</span><span>17:00–22:00</span><span data-en="until 21:00">tot 21:00</span></li>
+          <li data-d="3"><span data-en="Wednesday">Woensdag</span><span>17:00–22:00</span><span data-en="until 21:00">tot 21:00</span></li>
+          <li data-d="4"><span data-en="Thursday">Donderdag</span><span>17:00–22:00</span><span data-en="until 21:00">tot 21:00</span></li>
+          <li data-d="5"><span data-en="Friday">Vrijdag</span><span>17:00–22:00</span><span data-en="until 21:00">tot 21:00</span></li>
+          <li data-d="6"><span data-en="Saturday">Zaterdag</span><span>17:00–23:00</span><span data-en="until 21:00">tot 21:00</span></li>
+          <li data-d="0"><span data-en="Sunday">Zondag</span><span>17:00–23:00</span><span data-en="until 21:00">tot 21:00</span></li>
+        </ul>
+      </div>
+      <div class="card contact reveal">
+        <h3>Contact</h3>
+        <p>Emmastraat 13<br>1211 NE Hilversum</p>
+        <a href="tel:+31356210206">📞 035 621 02 06</a>
+        <a href="mailto:info@sanleo.nl">✉️ info@sanleo.nl</a>
+        <p class="park"><b data-en="Parking:">Parkeren:</b> <span data-en="free on Sundays">op zondag gratis</span></p>
+        <div class="socials">
+          <a href="https://www.instagram.com/sanleohilversum/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://www.facebook.com/sanleohilversum" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
+        </div>
+      </div>
+      <div class="card map reveal"><iframe title="San Leo op de kaart" loading="lazy" src="https://maps.google.com/maps?q=San%20Leo%2C%20Emmastraat%2013%2C%201211%20NE%20Hilversum&z=16&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="reserveren">
+  <div class="wrap res-grid">
+    <div class="res-intro reveal">
+      <div class="eyebrow">Prenota</div>
+      <h2 data-en="Book your table">Reserveer je tafel</h2>
+      <p data-en="Fill in the form and your table will be ready. You'll get a confirmation by email right away.">Vul het formulier in, dan staat je tafel klaar. Je krijgt direct een bevestiging per mail.</p>
+      <ul class="res-info">
+        <li><span data-en="Tue – Fri">Di – vr</span><b>17:00 – 22:00</b></li>
+        <li><span data-en="Sat – Sun">Za – zo</span><b>17:00 – 23:00</b></li>
+        <li><span data-en="Monday">Maandag</span><b data-en="Closed">Gesloten</b></li>
+        <li><span data-en="Parking">Parkeren</span><b data-en="Free on Sundays">Zondag gratis</b></li>
+      </ul>
+      <p class="res-call"><span data-en="Group of more than 12 people, hiring the restaurant or rather call?">Groep van meer dan 12 personen, de zaak afhuren of liever bellen?</span><br><a href="tel:+31356210206">035 621 02 06</a></p>
+    </div>
+    <form class="res-form reveal" id="resForm" novalidate>
+      <div class="row2">
+        <label><span data-en="Date">Datum</span><input type="date" name="datum" id="resDatum" required></label>
+        <label><span data-en="Time">Tijd</span><select name="tijd" id="resTijd" required><option value="">Kies eerst een datum</option></select></label>
+      </div>
+      <label><span data-en="Number of guests">Aantal personen</span>
+        <div class="pers" id="resPers"></div>
+        <input type="hidden" name="personen" id="resPersonen" value="2">
+      </label>
+      <label><span data-en="Name">Naam</span><input type="text" name="naam" autocomplete="name" required maxlength="80"></label>
+      <div class="row2">
+        <label><span data-en="Phone">Telefoon</span><input type="tel" name="telefoon" autocomplete="tel" required maxlength="20" placeholder="06 12345678"></label>
+        <label>E-mail<input type="email" name="email" autocomplete="email" required maxlength="120"></label>
+      </div>
+      <label><span data-en="Note <small>(optional)</small>">Opmerking <small>(optioneel)</small></span><textarea name="opmerking" rows="2" maxlength="600" placeholder="Bijv. verjaardag, kinderstoel, halal, allergie" data-en-ph="E.g. birthday, high chair, halal, allergy"></textarea></label>
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="ts" id="resTs">
+      <input type="hidden" name="lang" id="resLang" value="nl">
+      <button type="submit" class="btn btn-primary res-btn" id="resBtn">Reservering versturen</button>
+      <p class="res-msg" id="resMsg" role="status"></p>
+      <p class="res-privacy" data-en="We only use your details for your reservation and never share them.">We gebruiken je gegevens alleen voor je reservering en delen ze met niemand.</p>
+    </form>
+    <div class="res-done" id="resDone" hidden aria-live="polite"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="foot-logo"><svg class="logo-svg" role="img" aria-label="San Leo Ristorante Italiano"><use href="#sanleo-logo"/></svg></span>
+    <span>© <span id="yr"></span> San Leo Ristorante · <a href="https://www.instagram.com/sanleohilversum/" target="_blank" rel="noopener">@sanleohilversum</a></span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto"><button class="lb-close" id="lbClose" aria-label="Sluiten">✕</button><img id="lbImg" alt=""><p id="lbTxt"></p></div>
+
+<div class="mbar" id="mbar">
+  <a href="tel:+31356210206">📞 <span data-en="Call">Bel</span></a>
+  <a href="#bestellen">🛵 <span data-en="Delivery">Bezorgen</span></a>
+  <a href="#reserveren" class="main">🍽️ <span data-en="Book">Reserveer</span></a>
+</div>
+
+<script>
+/* ================================================================
+   MENUKAART — hier aanpassen
+   [naam, omschrijving NL, prijs, vega (1/0), omschrijving EN]
+   ================================================================ */
+const MENU = [
+  {id:"antipasti", tab:"Antipasti", en:"Antipasti", sub:"Koude voorgerechten", subEn:"Cold starters", items:[
+    ["Bruschetta","Geroosterd brood, tomaat, kaas, olijfolie","8",1,"Toasted bread, tomato, cheese, olive oil"],
+    ["Carpaccio","Ossenhaas, rucola, Parmezaan, pijnboompitten, truffelmayonaise","16",0,"Beef tenderloin, arugula, Parmesan, pine nuts, truffle mayo"],
+    ["Prosciutto di Parma","Parmaham met meloen","14",0,"Parma ham with melon"],
+    ["Burrata caprese","Cherrytomaatjes, basilicum, huisgemaakte pesto, pijnboompitten","13",1,"Cherry tomatoes, basil, homemade pesto, pine nuts"],
+    ["Antipasti San Leo","Italiaanse vleeswaren met olijven","15",0,"Italian cured meats with olives"],
+  ]},
+  {id:"caldi", tab:"Warme voorgerechten", en:"Warm starters", sub:"Antipasti caldi", subEn:"Antipasti caldi", items:[
+    ["Zuppa di pesce","Pittige vissoep met zeevruchten en een gamba","10",0,"Spicy fish soup with seafood and a king prawn"],
+    ["Zuppa di pomodoro","Tomatensoep, basilicum, crème fraîche","7",1,"Tomato soup, basil, crème fraîche"],
+    ["Funghi all'aglio","Gebakken champignons, olijfolie, paprikapoeder, knoflook","12",1,"Fried mushrooms, olive oil, paprika, garlic"],
+    ["Lumache","Slakken in champignons, knoflookboter en witte wijn","12",0,"Snails in mushrooms, garlic butter and white wine"],
+    ["Insalata di gamberoni","Gamba's in olijfolie en knoflook, rucola, kappertjes, limoen","14",0,"King prawns in olive oil and garlic, arugula, capers, lime"],
+    ["Capesante","Sint-jakobsschelpen in witte wijn, rucola, cherrytomaatjes","16",0,"Scallops in white wine, arugula, cherry tomatoes"],
+    ["Melanzane alla parmigiana","Gegrilde aubergine, cherrytomaat, mini mozzarella","12",1,"Grilled eggplant, cherry tomato, mini mozzarella"],
+  ]},
+  {id:"pasta", tab:"Pasta", en:"Pasta", sub:"Ook glutenvrij verkrijgbaar", subEn:"Gluten-free available", items:[
+    ["Spaghetti alla carbonara","Romige saus, spekjes, ei, Parmezaan","14",0,"Creamy sauce, bacon, egg, Parmesan"],
+    ["Spaghetti carne","Tomatensaus, knoflook, stukjes ossenhaas","16",0,"Tomato sauce, garlic, pieces of tenderloin",["Halal mogelijk: geef het aan bij je bestelling","Halal option: just let us know when ordering"]],
+    ["Spaghetti alla bolognese","Tomatensaus, oregano, gehakt, Parmezaan","14",0,"Tomato sauce, oregano, minced meat, Parmesan"],
+    ["Spaghetti al salmone","Stukjes gerookte zalm in roomsaus","15",0,"Smoked salmon in a cream sauce"],
+    ["Spaghetti alle vongole","Tomaatjes, bladpeterselie, pepers, vongole","18",0,"Tomatoes, flat-leaf parsley, peppers, clams"],
+    ["Penne al pollo","Kip, witte wijn, romige pestosaus","15",0,"Chicken, white wine, creamy pesto sauce",["Halal mogelijk: dan zonder witte wijn","Halal option: without the white wine"]],
+    ["Tagliatelle con funghi","Eekhoorntjesbrood in roomsaus","16",1,"Porcini in a cream sauce"],
+    ["Tagliatelle con gamberoni","Garnalen, limoen, peperoncino, knoflook, cherrytomaat","17",0,"Prawns, lime, chili, garlic, cherry tomato"],
+    ["Tagliolini neri con capesante","Garnalen, sint-jakobsschelpen, knoflook, cognac","22",0,"Prawns, scallops, garlic, cognac"],
+    ["Lasagne al forno","Vleeslasagne uit de oven","15",0,"Oven-baked meat lasagna"],
+  ]},
+  {id:"vega", tab:"Vegetarisch", en:"Vegetarian", sub:"Pasta vegetariana", subEn:"Pasta vegetariana", items:[
+    ["Tagliatelle al pesto","Basilicum, knoflook, huisgemaakte pesto, Parmezaan","12",1,"Basil, garlic, homemade pesto, Parmesan"],
+    ["Penne tre formaggi","Pecorino, gorgonzola, Parmezaan","15",1,"Pecorino, gorgonzola, Parmesan"],
+    ["Penne all'arrabbiata","Pittige tomatensaus, knoflook, olijven, Parmezaan","13",1,"Spicy tomato sauce, garlic, olives, Parmesan"],
+    ["Risotto ai funghi porcini","Paddenstoelen en eekhoorntjesbrood","17",1,"Mushrooms and porcini"],
+    ["Lasagne vegetariana","Vegetarische lasagne uit de oven","14",1,"Oven-baked vegetarian lasagna"],
+  ]},
+  {id:"pizze", tab:"Pizza", en:"Pizza", sub:"🍕 Alle pizza's met tomatensaus en kaas, tenzij anders vermeld", subEn:"🍕 All pizzas come with tomato sauce and cheese, unless stated otherwise", items:[
+    ["Caprese","Verse tomaat, huisgemaakte pesto","14",1,"Fresh tomato, homemade pesto"],
+    ["Salami","Salami","14",0,"Salami"],
+    ["Pepperoni","Pepperoni","14",0,"Pepperoni"],
+    ["Napoletana","Ansjovis, olijven, kappertjes","15",0,"Anchovies, olives, capers"],
+    ["Verdure","Paprika, courgette, aubergine, babyspinazie","15",1,"Bell pepper, zucchini, eggplant, baby spinach"],
+    ["Marinara","Zeevruchten, knoflook, oregano · zonder kaas","15",0,"Seafood, garlic, oregano · no cheese"],
+    ["Quattro formaggi","Gorgonzola, Parmezaan en extra kaas","15",1,"Gorgonzola, Parmesan and extra cheese"],
+    ["Quattro stagioni","Salami, ham, champignons, artisjok","16",0,"Salami, ham, mushrooms, artichoke"],
+    ["Pollo","Kip, gorgonzola","15",0,"Chicken, gorgonzola",1],
+    ["Tonno","Tonijn, ui, rucola","14",0,"Tuna, onion, arugula"],
+    ["San Leo","Gekruid gehakt, maïs, champignon, paprika, ui","16",0,"Seasoned minced meat, corn, mushroom, bell pepper, onion",1],
+    ["Calzone","Dichtgevouwen pizza met ham, ui, champignons","15",0,"Folded pizza with ham, onion, mushrooms"],
+  ]},
+  {id:"carne", tab:"Vlees", en:"Meat", sub:"Met verse groenten van de grill", subEn:"With fresh grilled vegetables", items:[
+    ["Ossobuco","Kalfsschenkel op spaghetti met tomatensaus","25",0,"Veal shank on spaghetti with tomato sauce"],
+    ["Petto d'anatra","Eendenborst, sinaasappellikeur, gegrilde groenten","24",0,"Duck breast, orange liqueur, grilled vegetables"],
+    ["Costolette di agnello","Lamskoteletten van de grill","25",0,"Grilled lamb chops"],
+    ["Scaloppine di vitello","Kalfsoesters, limoen en limoncello","25",0,"Veal escalopes, lime and limoncello"],
+    ["Filetto di manzo","Ossenhaas · saus: marsala & vijgen, porcini-room of peper","26",0,"Tenderloin · sauce: marsala & figs, porcini cream or pepper",["Halal mogelijk: kies dan de pepersaus","Halal option: choose the pepper sauce"]],
+    ["Spareribs","Salade, friet, knoflooksaus · hot of sweet","22",0,"Salad, fries, garlic sauce · hot or sweet"],
+    ["Kalfsspareribs","Salade, friet, knoflooksaus · hot of sweet","30",0,"Veal ribs, salad, fries, garlic sauce · hot or sweet",1],
+    ["Mixed grill","Ossenhaas, spareribs, kipfilet, salade, friet","40",0,"Tenderloin, spare ribs, chicken breast, salad, fries"],
+    ["Mixed grill halal","Ossenhaas, kalfsspareribs, kipfilet, salade, friet","45",0,"Tenderloin, veal ribs, chicken breast, salad, fries",1],
+  ]},
+  {id:"pesce", tab:"Vis", en:"Fish", sub:"Met verse groenten van de grill", subEn:"With fresh grilled vegetables", items:[
+    ["Gamberoni","Gegrilde grote garnalen, knoflook, zwarte peper, limoen","26",0,"Grilled king prawns, garlic, black pepper, lime"],
+    ["Filetti di sogliola","Tongfilet in olijfolie en witte wijn","23",0,"Sole fillet in olive oil and white wine"],
+    ["Salmone con spinaci","Zalm, citroen, spinazie","24",0,"Salmon, lemon, spinach"],
+  ]},
+  {id:"dolci", tab:"Dessert", en:"Dessert", sub:"Dolci", subEn:"Dolci", items:[
+    ["Tiramisù","Het klassieke Italiaanse dessert","8",0,"The classic Italian dessert"],
+    ["Torta al limone","Citroentaart, fruit, slagroom","9",0,"Lemon tart, fruit, whipped cream"],
+    ["Torta al cioccolato","Chocoladetaart, fruit, slagroom","9",0,"Chocolate cake, fruit, whipped cream"],
+    ["Panna cotta","Aardbeiensaus, fruit, pistache","8",0,"Strawberry sauce, fruit, pistachio"],
+    ["Frutta di stagione","Fruitsalade, slagroom, aardbeiensaus","7",0,"Fruit salad, whipped cream, strawberry sauce"],
+    ["Dame blanche","Vanille-ijs, chocoladesaus, slagroom","9",0,"Vanilla ice cream, chocolate sauce, whipped cream"],
+    ["Sgroppino","Citroensorbet, prosecco, scheutje wodka","10",0,"Lemon sorbet, prosecco, a splash of vodka"],
+  ]},
+];
+/* Vlees- en visgerechten worden geserveerd met verse groenten van de grill. */
+
+/* Geen foto's in het menu (alleen in 'Uit onze keuken') */
+const FOTOS = {};
+
+/* DRANKENKAART: [naam NL, prijs, toelichting NL, naam EN, toelichting EN] */
+const DRANKEN = [
+  {t:"Frisdranken", en:"Soft drinks", items:[
+    ["Coca-Cola · Zero · Sprite · Fanta","3,50"],
+    ["Cassis · Bitter lemon · Tonic · Rivella","3,50"],
+    ["Lipton Ice Tea · Green","3,50"],
+    ["Sourcy blauw · rood","3,50","","Sourcy still · sparkling"],
+    ["Appelsap · Fristi · Chocomel","3,50","","Apple juice · Fristi · Chocomel"],
+    ["Verse jus d'orange","4,50","","Fresh orange juice"],
+    ["San Pellegrino 0,75 L","7,50"],
+    ["Acqua Panna 0,75 L","7,50"],
+  ]},
+  {t:"Warme dranken", en:"Hot drinks", items:[
+    ["Koffie · Decaf","3,00","","Coffee · Decaf"],
+    ["Espresso · Macchiato","2,90"],
+    ["Doppio espresso","3,00"],
+    ["Cappuccino","3,50"],
+    ["Latte macchiato","3,75"],
+    ["Munt- of gemberthee","3,75","","Mint or ginger tea"],
+    ["Caffè San Leo","8,50","koffielikeur","","coffee liqueur"],
+    ["Caffè Italiano","8,50","Amaretto"],
+    ["Caffè Irlandese","8,50","Irish whiskey"],
+    ["Caffè Francese","8,50","Grand Marnier"],
+    ["Caffè Spagnolo","8,50","Tia Maria"],
+  ]},
+  {t:"Bier", en:"Beer", items:[
+    ["Peroni van de tap","4,50 | 7,95","klein | groot","Peroni on tap","small | large"],
+    ["Grolsch van de tap","4,25 | 7,50","klein | groot","Grolsch on tap","small | large"],
+    ["Grimbergen Blond","5,95"],
+    ["Grimbergen Dubbel","5,95"],
+    ["Grolsch 0.0%","4,75"],
+    ["Grolsch Radler","4,75"],
+  ]},
+  {t:"Witte wijn", en:"White wine", head:"glas | fles", headEn:"glass | bottle", items:[
+    ["Nespolino Chardonnay","5,50 | 28,00"],
+    ["Grillo","5,95 | 29,50"],
+    ["Pinot Grigio","6,25 | 31,00"],
+    ["Poggio Le Volpi Epos Frascati Riserva","34,95","fles","","bottle"],
+    ["Farina Lugana Bianco DOC","39,95","fles","","bottle"],
+  ]},
+  {t:"Rode wijn", en:"Red wine", head:"glas | fles", headEn:"glass | bottle", items:[
+    ["Sangiovese Merlot","5,20 | 27,50"],
+    ["Epicuro Nero d'Avola","5,50 | 29,50"],
+    ["Farina Bardolino","5,80 | 32,50"],
+    ["Castiglioni Chianti","44,50","fles","","bottle"],
+  ]},
+  {t:"Rosé & bubbels", en:"Rosé & bubbles", head:"glas | fles", headEn:"glass | bottle", items:[
+    ["Rosé","6,00 | 29,95"],
+    ["Maschio Prosecco","7,95 | 34,95","small | fles","","small | bottle"],
+  ]},
+  {t:"Cocktails", en:"Cocktails", items:[
+    ["Mojito","9,90","Bacardi, limoen, verse munt","","Bacardi, lime, fresh mint"],
+    ["Aperol Spritz","9,90","Aperol, prosecco, sinaasappel","","Aperol, prosecco, orange"],
+    ["Gin Tonic","9,90","Hendrick's, Fever-Tree, komkommer","","Hendrick's, Fever-Tree, cucumber"],
+    ["Mimosa","6,50","Bubbels en sinaasappelsap","","Bubbles and orange juice"],
+  ]},
+];
+
+/* ================================================================ */
+let LANG='nl';
+try{ if(localStorage.getItem('sanleo-lang')==='en') LANG='en'; }catch(e){}
+const T=(nl,en)=>LANG==='en'?en:nl;
+
+const tabs=document.getElementById('tabs'), panels=document.getElementById('panels');
+let activeTab='antipasti', vegOnly=false, halalOnly=false;
+
+function renderMenu(){
+  tabs.innerHTML=''; panels.innerHTML='';
+  const cats=[...MENU,{id:"dranken",tab:"Dranken",en:"Drinks",sub:"Bevande",subEn:"Bevande",drinks:true}];
+  cats.forEach(c=>{
+    const b=document.createElement('button');
+    b.className='tab'; b.textContent=T(c.tab,c.en); b.dataset.tab=c.id;
+    const p=document.createElement('div'); p.className='panel'; p.id=c.id;
+    if(c.drinks){
+      p.innerHTML=`<div class="panel-title"><h3>${T(c.tab,c.en)}</h3><small>${c.sub}</small></div>
+      <div class="drinks">${DRANKEN.map(g=>`<div class="dgroup"><h4>${T(g.t,g.en)}${g.head?`<small>${T(g.head,g.headEn)}</small>`:''}</h4>
+        ${g.items.map(([n,pr,note,nEn,noteEn])=>`<div class="drow"><span>${LANG==='en'&&nEn?nEn:n}${note?`<em>${LANG==='en'&&noteEn?noteEn:note}</em>`:''}</span><span class="dp">${pr}</span></div>`).join('')}
+      </div>`).join('')}</div>`;
+      b.dataset.drinks='1';
+    }else{
+      const show=i=>!(vegOnly&&!i[3])&&!(halalOnly&&!i[5]);
+      p.innerHTML=`<div class="panel-title"><h3>${T(c.tab,c.en)}</h3><small>${T(c.sub,c.subEn)}</small></div>
+      <div class="dishes">${c.items.map(it=>{const [n,d,pr,v,dEn,h]=it; return `
+        <div class="dish${show(it)?'':' hide'}${FOTOS[n]?' has-foto':''}">${FOTOS[n]?`<button class="dish-thumb" data-groot="media/${FOTOS[n][1]}" data-naam="${n}" aria-label="Foto: ${n}"><img src="media/${FOTOS[n][0]}" alt="${n}" loading="lazy"></button><div>`:''}<div class="dish-top"><h4>${n}${v?'<span class="tag">Vega</span>':''}${h===1?'<span class="tag tag-halal">Halal</span>':h?`<span class="tag tag-halal">${T('Halal mogelijk','Halal option')}</span>`:''}</h4>
+        <span class="dots"></span><span class="price">${pr||'–'}</span></div><p>${T(d,dEn||d)}</p>${Array.isArray(h)?`<p class="halal-note">${T(h[0],h[1])}</p>`:''}${FOTOS[n]?'</div>':''}</div>`}).join('')}
+      </div>`;
+      if(!c.items.some(show)) b.classList.add('hide');
+    }
+    if((vegOnly||halalOnly) && c.drinks) b.classList.add('hide');
+    tabs.appendChild(b); panels.appendChild(p);
+  });
+  let act=tabs.querySelector(`.tab[data-tab="${activeTab}"]:not(.hide)`)||tabs.querySelector('.tab:not(.hide)');
+  activeTab=act.dataset.tab; act.classList.add('active'); document.getElementById(activeTab).classList.add('active');
+}
+tabs.addEventListener('click',e=>{
+  const t=e.target.closest('.tab'); if(!t) return;
+  activeTab=t.dataset.tab;
+  document.querySelectorAll('.tab,.panel').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active'); document.getElementById(activeTab).classList.add('active');
+  t.scrollIntoView({behavior:'smooth',block:'nearest',inline:'center'});
+});
+document.getElementById('vegToggle').addEventListener('click',e=>{
+  vegOnly=!vegOnly; e.currentTarget.classList.toggle('on',vegOnly); renderMenu();
+});
+document.getElementById('halalToggle').addEventListener('click',e=>{
+  halalOnly=!halalOnly; e.currentTarget.classList.toggle('on',halalOnly); renderMenu();
+});
+
+/* ===== OPENINGSTIJDEN / NU OPEN ===== */
+const OPEN={0:[17,23],1:null,2:[17,22],3:[17,22],4:[17,22],5:[17,22],6:[17,23]};
+function openStatus(){
+  const DAGEN=T(['zondag','maandag','dinsdag','woensdag','donderdag','vrijdag','zaterdag'],['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']);
+  const now=new Date(), d=now.getDay(), h=now.getHours()+now.getMinutes()/60, o=OPEN[d];
+  const pill=document.getElementById('openPill'), txt=document.getElementById('openTxt');
+  pill.classList.remove('is-open');
+  if(o && h>=o[0] && h<o[1]){ pill.classList.add('is-open'); txt.textContent=T(`Nu open · tot ${o[1]}:00`,`Open now · until ${o[1]}:00`); }
+  else if(o && h<o[0]){ txt.textContent=T(`Vandaag open vanaf ${o[0]}:00`,`Open today from ${o[0]}:00`); }
+  else{
+    for(let i=1;i<=7;i++){const nd=(d+i)%7; if(OPEN[nd]){txt.textContent=T(`Gesloten · opent ${i===1?'morgen':DAGEN[nd]} ${OPEN[nd][0]}:00`,`Closed · opens ${i===1?'tomorrow':DAGEN[nd]} at ${OPEN[nd][0]}:00`);break;}}
+  }
+  const today=document.querySelector(`#hours li[data-d="${d}"]`);
+  if(today){today.classList.add('today');document.getElementById('todayHours').textContent=today.children[1].textContent;}
+}
+
+/* ===== TAAL ===== */
+function applyLang(){
+  document.documentElement.lang=LANG;
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    if(el.dataset.nl===undefined) el.dataset.nl=el.innerHTML;
+    el.innerHTML=LANG==='en'?el.dataset.en:el.dataset.nl;
+  });
+  document.querySelectorAll('[data-en-ph]').forEach(el=>{
+    if(el.dataset.nlPh===undefined) el.dataset.nlPh=el.placeholder;
+    el.placeholder=LANG==='en'?el.dataset.enPh:el.dataset.nlPh;
+  });
+  const lb=document.getElementById('langBtn'); lb.textContent=LANG==='en'?'🇳🇱 NL':'🇬🇧 EN';
+  lb.setAttribute('aria-label',LANG==='en'?'Naar Nederlands':'Switch to English');
+  document.getElementById('resLang').value=LANG;
+  renderMenu(); openStatus();
+  if(window.resRefresh) window.resRefresh();
+}
+document.getElementById('heroLang').addEventListener('click',()=>document.getElementById('langBtn').click());
+document.getElementById('langBtn').addEventListener('click',()=>{
+  LANG=LANG==='en'?'nl':'en'; try{localStorage.setItem('sanleo-lang',LANG)}catch(e){}
+  applyLang();
+});
+
+/* ===== FOTO GROOT BEKIJKEN ===== */
+const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbTxt=document.getElementById('lbTxt');
+function openLb(src,txt){lbImg.src=src;lbImg.alt=txt||'';lbTxt.textContent=txt||'';lb.classList.add('open');document.body.style.overflow='hidden';}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-groot]');
+  if(t){e.preventDefault();openLb(t.dataset.groot,t.dataset.naam||(t.querySelector('figcaption')||{}).textContent);return;}
+  if(e.target===lb||e.target.id==='lbClose') closeLb();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+
+/* ===== UI ===== */
+const nav=document.getElementById('nav'), mbar=document.getElementById('mbar');
+addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',scrollY>40);
+  const r=document.getElementById('reserveren').getBoundingClientRect();
+  mbar.classList.toggle('show',scrollY>innerHeight*.6 && !(r.top<innerHeight && r.bottom>0));
+},{passive:true});
+const links=document.getElementById('links');
+document.getElementById('burger').onclick=()=>links.classList.toggle('open');
+links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ===== RESERVEREN ===== */
+(function(){
+  const ENDPOINT='reserveren.php';
+  // laatste reserveertijd per dag (0=zo ... 6=za), null = gesloten — 1 uur voor sluiting
+  const TIJDEN={0:['17:00','22:00'],1:null,2:['17:00','21:00'],3:['17:00','21:00'],4:['17:00','21:00'],5:['17:00','21:00'],6:['17:00','22:00']};
+  const form=document.getElementById('resForm'); if(!form) return;
+  const datum=document.getElementById('resDatum'), tijd=document.getElementById('resTijd');
+  const msg=document.getElementById('resMsg'), btn=document.getElementById('resBtn');
+  const pers=document.getElementById('resPers'), persIn=document.getElementById('resPersonen');
+  document.getElementById('resTs').value=Date.now();
+
+  for(let i=1;i<=12;i++){
+    const b=document.createElement('button'); b.type='button'; b.textContent=i===12?'12+':i;
+    if(i===2) b.classList.add('on');
+    b.onclick=()=>{pers.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');persIn.value=i;
+      persExtra.hidden=i!==12; if(i===12){persExact.value=Math.max(12,+persExact.value||12);persIn.value=persExact.value;persExact.focus();}};
+    pers.appendChild(b);
+  }
+
+  const persExtra=document.createElement('div'); persExtra.className='pers-extra'; persExtra.hidden=true;
+  persExtra.innerHTML=`<span>${T('Exact aantal personen','Exact number of guests')}</span><input type="number" min="12" max="55" value="12" inputmode="numeric">`;
+  pers.after(persExtra);
+  const persExact=persExtra.querySelector('input');
+  persExact.addEventListener('input',()=>{persIn.value=Math.max(1,+persExact.value||12); if(typeof toonPlek==='function') toonPlek();});
+  const pad=n=>String(n).padStart(2,'0');
+  const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  datum.min=iso(new Date());
+  const max=new Date(); max.setMonth(max.getMonth()+6); datum.max=iso(max);
+
+  function vulTijden(){
+    const keep=tijd.value;
+    tijd.innerHTML=''; msg.textContent=''; msg.className='res-msg';
+    if(!datum.value){tijd.innerHTML=`<option value="">${T('Kies eerst een datum','Choose a date first')}</option>`;return;}
+    const d=new Date(datum.value+'T12:00'); const t=TIJDEN[d.getDay()];
+    if(!t){tijd.innerHTML=`<option value="">${T('Gesloten','Closed')}</option>`;msg.textContent=T('Op maandag zijn we gesloten. Kies een andere dag.','We are closed on Mondays. Please pick another day.');msg.className='res-msg err';return;}
+    let [h,m]=t[0].split(':').map(Number); const [eh,em]=t[1].split(':').map(Number);
+    const nu=new Date(); const isVandaag=datum.value===iso(nu); let n=0;
+    tijd.insertAdjacentHTML('beforeend',`<option value="">${T('Kies een tijd','Choose a time')}</option>`);
+    while(h<eh||(h===eh&&m<=em)){
+      const slot=pad(h)+':'+pad(m);
+      if(!isVandaag||new Date(datum.value+'T'+slot)-nu>30*60000){tijd.insertAdjacentHTML('beforeend',`<option>${slot}</option>`);n++;}
+      m+=15; if(m>=60){m-=60;h++;}
+    }
+    if(!n){tijd.innerHTML=`<option value="">${T('Niet meer beschikbaar','Not available')}</option>`;msg.textContent=T('Vandaag kan niet meer online. Bel ons even!','Online booking for today is closed. Please give us a call!');msg.className='res-msg err';}
+    else if(keep) tijd.value=keep;
+  }
+  /* bezetting per dag (max. 55 personen) */
+  let vrijOpDag=null;
+  const capMsg=document.createElement('p'); capMsg.className='res-cap'; capMsg.setAttribute('role','status');
+  datum.closest('.row2').after(capMsg);
+  function toonPlek(){
+    capMsg.className='res-cap'; capMsg.textContent='';
+    if(vrijOpDag===null||!datum.value) { btn.disabled=false; return; }
+    const p=+persIn.value;
+    if(vrijOpDag===0){capMsg.textContent=T('Helaas, we zitten op deze dag vol. Kies een andere dag of bel ons.','Sorry, we are fully booked on this day. Please choose another day or call us.');capMsg.classList.add('vol');btn.disabled=true;}
+    else if(p>vrijOpDag){capMsg.textContent=T(`Er ${vrijOpDag===1?'is':'zijn'} op deze dag nog ${vrijOpDag} ${vrijOpDag===1?'plek':'plekken'} vrij. Kies minder personen of bel ons.`,`Only ${vrijOpDag} seats left on this day. Choose fewer guests or call us.`);capMsg.classList.add('vol');btn.disabled=true;}
+    else if(vrijOpDag<=10){capMsg.textContent=T(`Bijna vol: nog ${vrijOpDag} ${vrijOpDag===1?'plek':'plekken'} vrij op deze dag.`,`Almost full: ${vrijOpDag} seats left on this day.`);capMsg.classList.add('bijna');btn.disabled=false;}
+    else btn.disabled=false;
+  }
+  async function checkPlek(){
+    vrijOpDag=null; toonPlek();
+    if(!datum.value||window.SANLEO_PREVIEW) return;
+    try{const r=await fetch(ENDPOINT+'?beschikbaar='+datum.value,{cache:'no-store'}); const j=await r.json(); if(typeof j.vrij==='number'){vrijOpDag=j.vrij;}}catch(e){}
+    toonPlek();
+  }
+  datum.addEventListener('change',()=>{vulTijden();checkPlek();});
+  pers.addEventListener('click',()=>setTimeout(toonPlek,0));
+  window.resRefresh=()=>{vulTijden(); if(!btn.disabled) btn.textContent=T('Reservering versturen','Send reservation');};
+
+
+  function toonBevestiging(){
+    const naam=form.naam.value.trim().split(' ')[0];
+    const d=new Date(datum.value+'T'+tijd.value);
+    const datumTxt=d.toLocaleDateString(LANG==='en'?'en-GB':'nl-NL',{weekday:'long',day:'numeric',month:'long'});
+    const p=+persIn.value, persTxt=(p===12?'12+':p)+' '+T(p===1?'persoon':'personen',p===1?'guest':'guests');
+    const pad2=n=>String(n).padStart(2,'0'), fmt=x=>x.getFullYear()+pad2(x.getMonth()+1)+pad2(x.getDate())+'T'+pad2(x.getHours())+pad2(x.getMinutes())+'00';
+    const eind=new Date(d.getTime()+2*3600e3);
+    const gcal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(T('Diner bij San Leo','Dinner at San Leo'))+'&dates='+fmt(d)+'/'+fmt(eind)+'&ctz=Europe/Amsterdam&location='+encodeURIComponent('San Leo, Emmastraat 13, 1211 NE Hilversum')+'&details='+encodeURIComponent(T('Reservering voor ','Reservation for ')+persTxt);
+    const done=document.getElementById('resDone');
+    done.innerHTML=`
+      <div class="eyebrow">${T('Reservering ontvangen','Reservation received')}</div>
+      <h3>${T('Bedankt, ','Thank you, ')}${naam.replace(/[<>&"]/g,'')}.</h3>
+      <p>${T('Je reservering is ontvangen. Hieronder staan de gegevens.','Your reservation has been received. The details are below.')}</p>
+      <ul class="done-list">
+        <li><span>${T('Datum','Date')}</span><b>${datumTxt.charAt(0).toUpperCase()+datumTxt.slice(1)}</b></li>
+        <li><span>${T('Tijd','Time')}</span><b>${tijd.value}</b></li>
+        <li><span>${T('Aantal personen','Guests')}</span><b>${persTxt}</b></li>
+        <li><span>${T('Adres','Address')}</span><b>Emmastraat 13, Hilversum</b></li>
+      </ul>
+      <p class="done-mail">${T('Er is een bevestiging gestuurd naar','A confirmation has been sent to')} <b>${form.email.value.replace(/[<>&"]/g,'')}</b>.</p>
+      <div class="done-actions">
+        <a class="btn btn-primary" href="${gcal}" target="_blank" rel="noopener">${T('Zet in agenda','Add to calendar')}</a>
+        <a class="btn btn-line" href="https://maps.google.com/?q=San+Leo+Emmastraat+13+Hilversum" target="_blank" rel="noopener">${T('Route','Directions')}</a>
+      </div>
+      <button type="button" class="done-again" id="resAgain">${T('Nieuwe reservering maken','Make another reservation')}</button>`;
+    form.hidden=true; done.hidden=false;
+    done.scrollIntoView({behavior:'smooth',block:'center'});
+    document.getElementById('resAgain').onclick=()=>{
+      done.hidden=true; form.hidden=false; form.reset();
+      form.querySelectorAll('input,select,textarea').forEach(el=>el.disabled=false);
+      btn.style.display=''; btn.disabled=false; btn.textContent=T('Reservering versturen','Send reservation');
+      msg.textContent=''; msg.className='res-msg'; persIn.value=2;
+      pers.querySelectorAll('button').forEach((x,i)=>x.classList.toggle('on',i===1)); persExtra.hidden=true;
+      document.getElementById('resTs').value=Date.now(); vulTijden(); vrijOpDag=null; toonPlek();
+    };
+  }
+
+  form.addEventListener('submit',async e=>{
+    e.preventDefault(); msg.className='res-msg'; msg.textContent='';
+    let fout=null;
+    form.querySelectorAll('[required]').forEach(el=>{
+      const leeg=!el.value.trim(); const ongeldig=el.type==='email'&&el.value&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value);
+      el.classList.toggle('invalid',leeg||ongeldig); if((leeg||ongeldig)&&!fout) fout=el;
+    });
+    if(fout){msg.textContent=T('Vul alle velden goed in.','Please fill in all fields correctly.');msg.className='res-msg err';fout.focus();return;}
+    btn.disabled=true; btn.textContent=T('Versturen…','Sending…');
+    try{
+      if(window.SANLEO_PREVIEW){await new Promise(r=>setTimeout(r,700)); throw {preview:true};}
+      const r=await fetch(ENDPOINT,{method:'POST',body:new FormData(form)});
+      const j=await r.json();
+      if(!j.ok) throw new Error(j.bericht);
+      toonBevestiging();
+      return;
+    }catch(err){
+      if(err&&err.preview){btn.disabled=false;btn.textContent=T('Reservering versturen','Send reservation');toonBevestiging();return;}
+      msg.innerHTML=(err&&err.message&&!/fetch|JSON|Failed/i.test(err.message)?err.message:T('Versturen lukte niet.','Sending failed.'))+' '+T('Bel ons gerust:','Feel free to call us:')+' <a href="tel:+31356210206">035 621 02 06</a>';
+      msg.className='res-msg err';
+      if(typeof checkPlek==='function') checkPlek();
+    }
+    btn.disabled=false; btn.textContent=T('Reservering versturen','Send reservation');
+  });
+})();
+
+applyLang();
+</script>
+<script>window.SANLEO_PREVIEW=true;</script>
+</body>
+</html>
