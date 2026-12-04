@@ -768,6 +768,39 @@ const MENU = [
     ["Dame blanche","Vanille-ijs, chocoladesaus, slagroom","9",0,"Vanilla ice cream, chocolate sauce, whipped cream"],
     ["Sgroppino","Citroensorbet, prosecco, scheutje wodka","10",0,"Lemon sorbet, prosecco, a splash of vodka"],
   ]},
+  {id:"extra", tab:"Extra's", en:"Extras", sub:"Supplementi", subEn:"Supplementi", groups:[
+    {t:"Bijgerechten", en:"Sides", items:[
+      ["Huisbrood met kruidenboter","4,00","","Homemade bread with herb butter"],
+      ["Portie friet","4,00","","Fries"],
+      ["Extra saus","1,50","","Extra sauce"],
+    ]},
+    {t:"Extra toppings", en:"Extra toppings", items:[
+      ["Ananas","2,00","","Pineapple"],
+      ["Ansjovis","2,00","","Anchovies"],
+      ["Artisjokken","2,50","","Artichokes"],
+      ["Champignons","2,00","","Mushrooms"],
+      ["Garnalen","6,00","","Prawns"],
+      ["Gehakt","3,00","","Minced beef"],
+      ["Gorgonzola","2,50"],
+      ["Ham","2,00"],
+      ["Kaas","2,00","","Cheese"],
+      ["Kappertjes","1,50","","Capers"],
+      ["Kip","3,00","","Chicken"],
+      ["Mozzarella","2,00"],
+      ["Olijven","2,00","","Olives"],
+      ["Paprika","2,00","","Bell pepper"],
+      ["Parmaham","3,00","","Parma ham"],
+      ["Parmezaanse kaas","2,00","","Parmesan"],
+      ["Pepertjes","1,00","","Chili peppers"],
+      ["Ricotta","1,40"],
+      ["Rucola","1,50","","Arugula"],
+      ["Salami","2,00"],
+      ["Tomaat","1,50","","Tomato"],
+      ["Tonijn","2,00","","Tuna"],
+      ["Ui","1,00","","Onion"],
+      ["Zalm","4,00","","Salmon"],
+    ]},
+  ]},
 ];
 /* Vlees- en visgerechten worden geserveerd met verse groenten van de grill. */
 
@@ -847,9 +880,9 @@ function renderMenu(){
     const b=document.createElement('button');
     b.className='tab'; b.textContent=T(c.tab,c.en); b.dataset.tab=c.id;
     const p=document.createElement('div'); p.className='panel'; p.id=c.id;
-    if(c.drinks){
-      p.innerHTML=`<div class="panel-title"><h3>${T(c.tab,c.en)}</h3><small>${c.sub}</small></div>
-      <div class="drinks">${DRANKEN.map(g=>`<div class="dgroup"><h4>${T(g.t,g.en)}${g.head?`<small>${T(g.head,g.headEn)}</small>`:''}</h4>
+    if(c.drinks||c.groups){
+      p.innerHTML=`<div class="panel-title"><h3>${T(c.tab,c.en)}</h3><small>${T(c.sub,c.subEn||c.sub)}</small></div>
+      <div class="drinks">${(c.groups||DRANKEN).map(g=>`<div class="dgroup"><h4>${T(g.t,g.en)}${g.head?`<small>${T(g.head,g.headEn)}</small>`:''}</h4>
         ${g.items.map(([n,pr,note,nEn,noteEn])=>`<div class="drow"><span>${LANG==='en'&&nEn?nEn:n}${note?`<em>${LANG==='en'&&noteEn?noteEn:note}</em>`:''}</span><span class="dp">${pr}</span></div>`).join('')}
       </div>`).join('')}</div>`;
       b.dataset.drinks='1';
@@ -862,7 +895,7 @@ function renderMenu(){
       </div>`;
       if(!c.items.some(show)) b.classList.add('hide');
     }
-    if((vegOnly||halalOnly) && c.drinks) b.classList.add('hide');
+    if((vegOnly||halalOnly) && (c.drinks||c.groups)) b.classList.add('hide');
     tabs.appendChild(b); panels.appendChild(p);
   });
   let act=tabs.querySelector(`.tab[data-tab="${activeTab}"]:not(.hide)`)||tabs.querySelector('.tab:not(.hide)');
